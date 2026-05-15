@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mevolanne Meloon | Personal Profile</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, #e4e8ed, #0074D9);
+            color: rgb(47, 125, 227);
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .profile-card {
+            background-color: rgb(245, 245, 245);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px black;
+        }
+
+        .profile-card img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 45px;
+            margin-top: 15px;
+        }
+
+        h2 {
+            color: #8f0707;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .info {
+            text-align: left;
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        .info li {
+            margin: 10px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #FFD700;
+            color: black;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: #0074D9;
+        }
+
+        #contactNumber {
+            display: none;
+            font-size: 22px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="profile-card">
+
+            <!-- Profile Image -->
+            <img src="C:\Users\mevol\Music\62262_166237913522279_1483000966_n.jpg" alt="Mevolanne Meloon">
+
+            <!-- Name -->
+            <h1>Mevolanne Meloon</h1>
+
+            <!-- Title -->
+            <h2>National Swimmer | Student Leader | Media Member</h2>
+
+            <!-- Introduction -->
+            <p>
+                Welcome to my personal profile webpage. I am a dedicated
+                national swimmer, student leader, and Advanced Level student
+                from St. Joseph’s College Colombo 10. With strong leadership,
+                discipline, and teamwork skills, I continue to balance
+                academics, sports, and media activities while representing
+                my school with pride.
+            </p>
+
+            <!-- Personal Information -->
+            <h2>Personal Information</h2>
+
+            <div class="info">
+                <ul>
+                    <li><b>Age:</b> 19 Years Old</li>
+                    <li><b>School:</b> St. Joseph’s College Colombo 10</li>
+                    <li><b>Position:</b> Swimming Vice Captain</li>
+                    <li><b>Sport:</b> National Swimming Athlete</li>
+                    <li><b>Studies:</b> Advanced Level Student</li>
+                    <li><b>Club:</b> Media Circle Member</li>
+                    <li><b>Skills:</b> Leadership, Teamwork, Communication & Discipline</li>
+                </ul>
+            </div>
+
+            <!-- Educational Qualifications -->
+            <h2>Educational Qualifications</h2>
+
+            <p>
+                Successfully obtained <b>6 A passes</b> in the G.C.E Ordinary Level Examination
+                and currently pursuing G.C.E Advanced Level studies at
+                St. Joseph’s College Colombo 10.
+            </p>
+
+            <!-- School Profile -->
+            <h2>School Profile</h2>
+
+            <p>
+                St. Joseph’s College Colombo 10 is one of the leading Catholic
+                educational institutions in Sri Lanka, recognized for academic
+                excellence, discipline, leadership, and achievements in sports.
+                The college has produced outstanding students, athletes,
+                and leaders who have represented the nation in various fields.
+            </p>
+
+            <!-- Swimming Performance -->
+            <h2>Swimming Performance</h2>
+
+            <p>
+                Represented St. Joseph’s College Colombo 10 in competitive
+                swimming meets and national-level competitions. Contributed
+                towards school victories in inter-house championships while
+                demonstrating dedication, sportsmanship, and consistent
+                athletic performance.
+            </p>
+            <style>
+   
+
+    .container {
+        background-color: rgba(0, 0, 0, 0.6);
+        min-height: 100vh;
+        padding: 30px;
+    }
+
+</style>
+   
+
+<!-- Social Media Section -->
+<h2>Social Media Profiles</h2>
+
+<div class="info">
+    <ul>
+        <li>
+            <b>Instagram:</b>
+            <a href="https://www.instagram.com/mevolanne.lazarus"
+               target="_blank"
+               style="color: #FFD700;">
+               @mevolanne.lazarus
+            </a>
+        </li>
+
+        <li>
+            <b>Snapchat:</b>
+            <span style="color:#FFD700;">
+                mevolanne.laza
+            </span>
+        </li>
+    </ul>
+</div>
+            <!-- Contact Button -->
+            <button class="btn" onclick="showContact()">
+                Contact Me
+            </button>
+
+            <!-- Hidden Contact Number -->
+            <p id="contactNumber">
+                📞 0779174610
+            </p>
+
+            <!-- School Website Button -->
+            <br>
+
+            <a class="btn" href="https://stjosephscollege.lk/" target="_blank">
+                Visit My School
+            </a>
+
+        </div>
+
+        <footer>
+            © 2026 Mevolanne Meloon 
+        </footer>
+
+    </div>
+
+    <script>
+        function showContact() {
+            document.getElementById("contactNumber").style.display = "block";
+        }
+    </script>
+
+</body>
+
+</html>
